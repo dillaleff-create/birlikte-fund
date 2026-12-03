@@ -97,7 +97,6 @@ h3 { margin: 0; font-size: clamp(1.55rem, 3vw, 2.15rem); letter-spacing: -.025em
 .site-footer { background: var(--pine); color: #e0e9df; font-size: .875rem; }
 .site-footer .wrap { min-height: 5rem; flex-wrap: wrap; padding-block: 1rem; }
 .site-footer p { margin: 0; }
-.site-footer .image-credit { color: #bdcbbf; }
 @media (max-width: 42rem) {
   .site-header .wrap { min-height: 4.4rem; gap: .6rem; }
   .brand { gap: .38rem; font-size: 1.35rem; }
