@@ -126,3 +126,39 @@ h3 { margin: 0; font-size: clamp(1.55rem, 3vw, 2.15rem); letter-spacing: -.025em
 @media (max-width: 22rem) {
   .site-nav .mission-nav { display: none; }
 }
+/* Multi-page layout */
+.site-nav a[aria-current="page"] { color: var(--moss); text-decoration: underline; }
+.page-head { background: var(--forest); color: #fff; padding-block: clamp(3rem, 7vw, 5.5rem); }
+.page-head h1 { font-size: clamp(2.4rem, 5.5vw, 4.75rem); }
+.lede { max-width: 40rem; margin: 1.2rem 0 0; color: #e3ebdf; font-size: clamp(1rem, 1.6vw, 1.2rem); line-height: 1.6; }
+.prose { max-width: 46rem; margin-top: 1.6rem; color: var(--muted); line-height: 1.7; }
+.prose h2 { margin: 2.6rem 0 .4rem; color: var(--ink); font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -.025em; }
+.prose h2:first-child { margin-top: 0; }
+.prose p, .prose ul { margin: .8rem 0 0; }
+.prose li { margin-top: .45rem; }
+.prose strong { color: var(--ink); }
+.prose a { color: #2f5a41; }
+.facts { display: grid; gap: 0; margin: 1rem 0 0; border-top: 1px solid var(--line); }
+.facts div { display: grid; grid-template-columns: 14rem 1fr; gap: .4rem 1.5rem; padding: .7rem 0; border-bottom: 1px solid var(--line); }
+.facts dt { color: var(--ink); font-weight: 600; }
+.facts dd { margin: 0; }
+.contact.links .wrap { display: block; }
+.card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 2rem; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: .5rem; padding: 1.5rem; }
+.card h3 { font-size: clamp(1.35rem, 2.2vw, 1.7rem); }
+.card h3 a { text-decoration: none; }
+.card h3 a::after { content: ' →'; color: #3a614d; }
+.card h3 a:hover { text-decoration: underline; }
+.card p { margin: .7rem 0 0; color: var(--muted); line-height: 1.6; }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 4rem; }
+.contact-grid h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.contact-grid p, .contact-grid address { margin: 1rem 0 0; color: var(--muted); font-style: normal; line-height: 1.7; }
+.contact-grid .contact-email { color: var(--ink); }
+.contact-grid .note { font-size: .9rem; }
+.footer-nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-top: 1.25rem; }
+.footer-nav a { color: var(--moss); }
+.site-footer a { color: inherit; }
+@media (max-width: 52rem) {
+  .card-grid, .contact-grid { grid-template-columns: 1fr; }
+  .facts div { grid-template-columns: 1fr; }
+}
