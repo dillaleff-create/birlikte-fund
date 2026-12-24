@@ -181,3 +181,30 @@ p { margin: 0; }
   .facts div { flex-direction: column; gap: 4px; }
   .ftr-in { grid-template-columns: 1fr; }
 }
+
+/* plant page: lists and form */
+.steps { margin: 14px 0; padding-left: 1.3em; }
+.steps li + li { margin-top: 8px; }
+.row { scroll-margin-top: 100px; }
+.frm { scroll-margin-top: 120px; margin-top: 28px; display: grid; gap: 20px; max-width: 30em; }
+.frm label { display: grid; gap: 8px; font-size: 14px; color: var(--ink); }
+.frm input:not([type=checkbox]), .frm select { width: 100%; min-height: 50px; padding: 0 14px; font: inherit; font-size: 17px; color: var(--ink); background: #fff; border: 1px solid #8d999e; border-radius: 0; }
+.frm .chk { grid-template-columns: 20px 1fr; gap: 12px; align-items: start; line-height: 1.5; }
+.frm .chk input { width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--lake); }
+.frm button { justify-self: start; min-height: 52px; padding: 0 28px; font: inherit; font-weight: 500; color: #fff; background: var(--lake); border: 0; cursor: pointer; }
+.frm button:hover { background: var(--ink); }
+@media (max-width: 1100px) and (min-width: 721px) { .hdr nav ul { gap: 22px; } .hdr-in { gap: 22px; } }
+
+/* planting map */
+.mapsec { padding-bottom: clamp(64px, 8vw, 120px); }
+.mapsec h2 { font-size: clamp(34px, 3.6vw, 60px); line-height: 1; letter-spacing: -.03em; }
+.map-note { margin: 20px 0 28px; max-width: 40em; color: var(--ink-2); line-height: 1.6; }
+.map { height: clamp(360px, 60vh, 620px); background: var(--ice); z-index: 0; }
+.pop p { margin: 6px 0 0 !important; }
+.pop figure { margin: 10px 0 0; }
+.pop img { width: 100%; }
+.pop figcaption { font-size: 12px; color: var(--ink-3); }
+
+.steps:first-child { margin-top: 0; }
+.mapsec { scroll-margin-top: 110px; }
+.phero h1.long { max-width: none; font-size: clamp(30px, 6.4vw, 104px); }
