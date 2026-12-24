@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Посади дерево | Общественный фонд Birlikte</title>
+  <meta name="description" content="Посадка деревьев в Кыргызстане партиями вместе с лесхозом: участок на карте, фото и отчёты о приживаемости.">
+  <meta property="og:title" content="Посади дерево | Общественный фонд Birlikte">
+  <meta property="og:description" content="Посадка деревьев в Кыргызстане партиями вместе с лесхозом: участок на карте, фото и отчёты о приживаемости.">
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Khan_Tengri%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg/1280px-Khan_Tengri%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg">
+  <link rel="canonical" href="https://birliktefund.org/ru/plant/">
+  <link rel="alternate" hreflang="en" href="https://birliktefund.org/plant/">
+  <link rel="alternate" hreflang="ru" href="https://birliktefund.org/ru/plant/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://upload.wikimedia.org">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../../assets/site.css?v=20261224">
+  <script src="../../assets/site.js?v=20261224"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="../../assets/map.js?v=20261224"></script>
+</head>
+<body>
+  <header class="hdr">
+    <div class="g hdr-in">
+      <a class="wm" href="../../ru/"><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M0 40 22 6l9 13 8-11 25 32z"/></svg><span>Birlikte<small>Общественный фонд</small></span></a>
+      <nav aria-label="Главное меню">
+        <ul>
+          <li><a href="../../ru/about/">О фонде</a></li>
+          <li><a href="../../ru/mission/">Миссия и программы</a></li>
+          <li><a href="../../ru/plant/" aria-current="page">Посади дерево</a></li>
+          <li><a href="../../ru/contact/">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="lang" href="../../plant/" hreflang="en" lang="en" title="English">EN</a>
+    </div>
+  </header>
+  <main>
+    <section class="phero">
+      <img class="phero-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Picea_schrenkiana_forest_in_the_Tien_Shan_mountains_near_Song-Kul%2C_Kyrgyzstan.jpg/1920px-Picea_schrenkiana_forest_in_the_Tien_Shan_mountains_near_Song-Kul%2C_Kyrgyzstan.jpg" alt="Горный еловый лес" fetchpriority="high">
+      <div class="g phero-in">
+        <p class="crumbs"><a href="../../ru/">Главная</a></p>
+        <h1>Посади дерево</h1>
+      </div>
+    </section>
+    <section class="g plead"><p class="rv">Будем сажать деревья в Кыргызстане партиями и показывать, что с ними стало.</p></section>
+    <section class="g mapsec" id="map">
+      <h2 class="rv">Карта посадок</h2>
+      <p class="map-note" id="map-note">Участок для первой партии ещё согласовываем. После посадки здесь появится точка с фото и числом прижившихся деревьев.</p>
+      <div class="map" id="batch-map" role="region" aria-label="Карта Кыргызстана с партиями посадок" data-src="../../assets/batches.json"></div>
+    </section>
+    <div class="g body has-aside">
+      <div class="rows">
+        <section class="row rv">
+          <h2>Как это работает</h2>
+          <div class="row-txt">
+            <ol class="steps"><li>Вы выбираете, сколько деревьев поддержать.</li><li>Мы собираем партию, например 100 деревьев.</li><li>Когда партия набралась, сажаем её с лесхозом в ближайший сезон: весной или осенью.</li><li>Публикуем отчёт: место, фото и расходы.</li><li>Возвращаемся и показываем, сколько деревьев прижилось.</li></ol>
+          </div>
+        </section>
+        <section class="row rv">
+          <h2>Как следить за своими деревьями</h2>
+          <div class="row-txt">
+            <p>У каждой партии будет номер и своя страница. Ссылку на неё получат все, кто поддержал посадку. На странице планируем показывать:</p>
+            <ul class="steps"><li>участок на карте;</li><li>фото с датой и геометкой, 2–3 раза в год;</li><li>сколько деревьев посажено, прижилось и заменено;</li><li>отчёт о расходах.</li></ul>
+            <p>Следим за участком целиком, а не за каждым деревом отдельно. На больших участках хотим добавить съёмку с дрона «до и после», если получим нужные разрешения. На спутниковых снимках молодые саженцы первые годы почти не видны, поэтому главное для нас фото и подсчёт на месте.</p>
+          </div>
+        </section>
+        <section class="row rv">
+          <h2>На что пойдут деньги</h2>
+          <div class="row-txt">
+            <p>Саженцы и посадка, полив и уход, замена погибших деревьев, отчёты и работа фонда. Цену дерева и точные доли опубликуем до открытия сбора.</p>
+          </div>
+        </section>
+        <section class="row rv">
+          <h2>Что сейчас</h2>
+          <div class="row-txt">
+            <p>Мы на этапе подготовки: согласовываем участок с лесхозом и подключаем приём пожертвований. <strong>Сбор ещё не открыт.</strong> Первую посадку планируем на весну 2027 года.</p>
+          </div>
+        </section>
+        <section class="row rv" id="business">
+          <h2>Компаниям</h2>
+          <div class="row-txt">
+            <p>Ищем первые компании-партнёры. Можно поддержать именную рощу, приехать на посадку командой и получить отчёт о том, сколько деревьев прижилось.</p>
+            <p>Оплата сейчас не нужна: достаточно письма об интересе. Точные условия пришлём, когда согласуем участок. Напишите на <a href="mailto:dill@birliktefund.org">dill@birliktefund.org</a> или заполните форму.</p>
+          </div>
+        </section>
+        <section class="row rv">
+          <h2>Узнать о старте</h2>
+          <div class="row-txt">
+            <p>Оставьте контакты, и мы напишем, когда откроется сбор на первую партию.</p>
+            <form class="frm" id="notify" action="mailto:dill@birliktefund.org" data-subject="Посади дерево: сообщите о старте" data-done="Письмо подготовлено. Если почта не открылась, напишите нам на dill@birliktefund.org.">
+              <label>Имя<input name="name" autocomplete="name" required maxlength="80"></label>
+              <label>Эл. почта<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+              <label>Кто вы<select name="type"><option>Хочу посадить дерево</option><option>Представляю компанию</option><option>Хочу помочь как волонтёр</option></select></label>
+              <label class="chk"><input type="checkbox" required><span>Согласен(на) получать письма о проекте и с <a href="../privacy/">политикой конфиденциальности</a></span></label>
+              <button type="submit">Сообщите мне о старте</button>
+              <p class="dim" role="status">После нажатия откроется ваша почта с готовым письмом, останется его отправить.</p>
+            </form>
+          </div>
+        </section>
+      </div>
+      <aside class="aside rv"><h2>Первая партия</h2><dl><dt>Участок</dt><dd>Согласовываем</dd><dt>Цена дерева</dt><dd>Опубликуем до открытия сбора</dd><dt>Посадка</dt><dd>План: весна 2027</dd><dt>Сбор</dt><dd>Ещё не открыт</dd></dl><p><a class="tlink" href="#notify">Сообщите мне о старте</a></p></aside>
+    </div>
+  </main>
+  <footer class="ftr">
+    <div class="g ftr-in">
+      <div>
+        <p class="ftr-name">Общественный фонд «Birlikte»</p>
+        <p>ул. Московская, 37, кв. 13<br>г. Бишкек, 720011, Кыргызская Республика</p>
+        <p><a href="mailto:dill@birliktefund.org">dill@birliktefund.org</a></p>
+      </div>
+      <div>
+        <p>Рег. № 114773-3301-ОФ<br>ИНН 01101201110107<br>Зарегистрирован 11 января 2011 г.</p>
+        <p class="ftr-dim">birliktefund.org — официальный сайт фонда.</p>
+      </div>
+      <nav aria-label="Главное меню">
+        <ul>
+          <li><a href="../../ru/about/">О фонде</a></li>
+          <li><a href="../../ru/mission/">Миссия и программы</a></li>
+          <li><a href="../../ru/plant/">Посади дерево</a></li>
+          <li><a href="../../ru/contact/">Контакты</a></li>
+          <li><a href="../../ru/privacy/">Конфиденциальность</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="g ftr-cred"><p>Фото: Maryliflower (CC BY-SA 4.0), ElenaLitera (CC BY-SA 4.0), Ekrem Canli (CC BY-SA 3.0), Patrick Barry (CC BY-SA 2.0), Wikimedia Commons.</p></div>
+  </footer>
+</body>
+</html>

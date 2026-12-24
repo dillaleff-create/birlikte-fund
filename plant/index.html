@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plant a tree | Birlikte Public Foundation</title>
+  <meta name="description" content="Tree planting in Kyrgyzstan in batches with a forestry office: plot on a map, photos and survival reports.">
+  <meta property="og:title" content="Plant a tree | Birlikte Public Foundation">
+  <meta property="og:description" content="Tree planting in Kyrgyzstan in batches with a forestry office: plot on a map, photos and survival reports.">
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Khan_Tengri%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg/1280px-Khan_Tengri%2C_Southern_Inylchek_Glacier%2C_Tien_Shan_%E2%80%94_Golden_Hour.jpg">
+  <link rel="canonical" href="https://birliktefund.org/plant/">
+  <link rel="alternate" hreflang="en" href="https://birliktefund.org/plant/">
+  <link rel="alternate" hreflang="ru" href="https://birliktefund.org/ru/plant/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://upload.wikimedia.org">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="../assets/site.css?v=20261224">
+  <script src="../assets/site.js?v=20261224"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="../assets/map.js?v=20261224"></script>
+</head>
+<body>
+  <header class="hdr">
+    <div class="g hdr-in">
+      <a class="wm" href="../"><svg viewBox="0 0 64 40" aria-hidden="true"><path d="M0 40 22 6l9 13 8-11 25 32z"/></svg><span>Birlikte<small>Public Foundation</small></span></a>
+      <nav aria-label="Main menu">
+        <ul>
+          <li><a href="../about/">About us</a></li>
+          <li><a href="../mission/">Mission and programs</a></li>
+          <li><a href="../plant/" aria-current="page">Plant a tree</a></li>
+          <li><a href="../contact/">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="lang" href="../ru/plant/" hreflang="ru" lang="ru" title="Русский">RU</a>
+    </div>
+  </header>
+  <main>
+    <section class="phero">
+      <img class="phero-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Picea_schrenkiana_forest_in_the_Tien_Shan_mountains_near_Song-Kul%2C_Kyrgyzstan.jpg/1920px-Picea_schrenkiana_forest_in_the_Tien_Shan_mountains_near_Song-Kul%2C_Kyrgyzstan.jpg" alt="Mountain spruce forest" fetchpriority="high">
+      <div class="g phero-in">
+        <p class="crumbs"><a href="../">Home</a></p>
+        <h1>Plant a tree</h1>
+      </div>
+    </section>
+    <section class="g plead"><p class="rv">We will plant trees in Kyrgyzstan in batches and show what happens to them.</p></section>
+    <section class="g mapsec" id="map">
+      <h2 class="rv">Planting map</h2>
+      <p class="map-note" id="map-note">The plot for the first batch is still being agreed. After planting, a point will appear here with photos and the number of surviving trees.</p>
+      <div class="map" id="batch-map" role="region" aria-label="Map of Kyrgyzstan with planting batches" data-src="../assets/batches.json"></div>
+    </section>
+    <div class="g body has-aside">
+      <div class="rows">
+        <section class="row rv">
+          <h2>How it works</h2>
+          <div class="row-txt">
+            <ol class="steps"><li>You choose how many trees to support.</li><li>We collect a batch, for example 100 trees.</li><li>Once a batch is full, we plant it with a forestry office in the next season, spring or autumn.</li><li>We publish a report with the location, photos and costs.</li><li>We come back and show how many trees survived.</li></ol>
+          </div>
+        </section>
+        <section class="row rv">
+          <h2>How to follow your trees</h2>
+          <div class="row-txt">
+            <p>Each batch will have a number and its own page. Everyone who supported it will get the link. We plan to show:</p>
+            <ul class="steps"><li>the plot on a map;</li><li>dated, geotagged photos 2–3 times a year;</li><li>how many trees were planted, survived and were replaced;</li><li>a report on costs.</li></ul>
+            <p>We follow the plot as a whole, not each tree separately. On larger plots we want to add before-and-after drone photos, if we get the necessary permits. Young seedlings are barely visible on satellite images in their first years, so photos and counts on the ground matter most.</p>
+          </div>
+        </section>
+        <section class="row rv">
+          <h2>Where the money will go</h2>
+          <div class="row-txt">
+            <p>Seedlings and planting, watering and care, replacement of trees that die, reports and the foundation’s work. We will publish the price per tree and the exact shares before donations open.</p>
+          </div>
+        </section>
+        <section class="row rv">
+          <h2>Where we are now</h2>
+          <div class="row-txt">
+            <p>We are preparing: agreeing on a plot with a forestry office and setting up donations. <strong>Donations are not open yet.</strong> We plan the first planting for spring 2027.</p>
+          </div>
+        </section>
+        <section class="row rv" id="business">
+          <h2>For companies</h2>
+          <div class="row-txt">
+            <p>We are looking for our first company partners. You can support a named grove, join the planting as a team and get a report on how many trees survived.</p>
+            <p>No payment is needed now, only a note of interest. We will send exact terms once the plot is agreed. Write to <a href="mailto:dill@birliktefund.org">dill@birliktefund.org</a> or use the form.</p>
+          </div>
+        </section>
+        <section class="row rv">
+          <h2>Get notified</h2>
+          <div class="row-txt">
+            <p>Leave your contact details and we will write when donations for the first batch open.</p>
+            <form class="frm" id="notify" action="mailto:dill@birliktefund.org" data-subject="Plant a tree: tell me when it starts" data-done="Your message is ready. If your email app did not open, write to dill@birliktefund.org.">
+              <label>Name<input name="name" autocomplete="name" required maxlength="80"></label>
+              <label>Email<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+              <label>You are<select name="type"><option>I want to plant a tree</option><option>I represent a company</option><option>I want to volunteer</option></select></label>
+              <label class="chk"><input type="checkbox" required><span>I agree to receive emails about the project and to the <a href="../privacy/">privacy policy</a></span></label>
+              <button type="submit">Tell me when it starts</button>
+              <p class="dim" role="status">Your email app will open with a ready message. Just press send.</p>
+            </form>
+          </div>
+        </section>
+      </div>
+      <aside class="aside rv"><h2>First batch</h2><dl><dt>Plot</dt><dd>Being agreed</dd><dt>Price per tree</dt><dd>To be published before donations open</dd><dt>Planting</dt><dd>Planned for spring 2027</dd><dt>Donations</dt><dd>Not open yet</dd></dl><p><a class="tlink" href="#notify">Tell me when it starts</a></p></aside>
+    </div>
+  </main>
+  <footer class="ftr">
+    <div class="g ftr-in">
+      <div>
+        <p class="ftr-name">Birlikte Public Foundation</p>
+        <p>37 Moskovskaya St., apt. 13<br>Bishkek 720011, Kyrgyz Republic</p>
+        <p><a href="mailto:dill@birliktefund.org">dill@birliktefund.org</a></p>
+      </div>
+      <div>
+        <p>Reg. No. 114773-3301-ОФ<br>INN 01101201110107<br>Registered 11 January 2011</p>
+        <p class="ftr-dim">birliktefund.org is the official website of the foundation.</p>
+      </div>
+      <nav aria-label="Main menu">
+        <ul>
+          <li><a href="../about/">About us</a></li>
+          <li><a href="../mission/">Mission and programs</a></li>
+          <li><a href="../plant/">Plant a tree</a></li>
+          <li><a href="../contact/">Contact</a></li>
+          <li><a href="../privacy/">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="g ftr-cred"><p>Photos: Maryliflower (CC BY-SA 4.0), ElenaLitera (CC BY-SA 4.0), Ekrem Canli (CC BY-SA 3.0), Patrick Barry (CC BY-SA 2.0), via Wikimedia Commons.</p></div>
+  </footer>
+</body>
+</html>
