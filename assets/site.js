@@ -1,6 +1,6 @@
 // Azure: put the form endpoint URL here. While empty, the form opens the visitor's email app.
 // Before switching, update the form note and both privacy pages.
-var FORM_ENDPOINT='';
+var FORM_ENDPOINT='https://birlikte-podpiska-kg.azurewebsites.net/api/subscribe';
 document.documentElement.classList.add('js');
 addEventListener('DOMContentLoaded',function(){
   var h=document.querySelector('.hdr');
@@ -14,10 +14,10 @@ addEventListener('DOMContentLoaded',function(){
   f.addEventListener('submit',function(e){
     e.preventDefault();
     var b=[f.elements.name.value,f.elements.email.value,f.elements.type.value].join('\r\n');
-    if(FORM_ENDPOINT){
+    if(FORM_ENDPOINT&&f.id==='notify'){
       var s=f.querySelector('[role=status]'),btn=f.querySelector('button'),ru=document.documentElement.lang==='ru';btn.disabled=true;
       fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:f.elements.name.value,email:f.elements.email.value,type:f.elements.type.value,lang:document.documentElement.lang})})
-        .then(function(r){if(!r.ok)throw 0;s.textContent=ru?'Спасибо! Мы напишем, когда откроется сбор.':'Thank you! We will write when donations open.';f.reset()})
+        .then(function(r){if(!r.ok)throw 0;s.textContent=ru?'Спасибо! Вы в списке, мы напишем.':'Thank you! You are on the list, we will write to you.';f.reset()})
         .catch(function(){s.textContent=ru?'Не получилось отправить. Напишите нам на dill@birliktefund.org.':'Could not send. Please write to dill@birliktefund.org.'})
         .then(function(){btn.disabled=false});
       return;
